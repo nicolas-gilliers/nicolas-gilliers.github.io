@@ -16,9 +16,6 @@ Je suis maître de conférence au [MAP5](https://map5.mi.parisdescartes.fr/) dan
 J'ai travaillé dans plusieurs laboratoires pendant mes post-doctorats, à Trondheim (NO) avec Kurusch Ebrahimi-Fard, à Greifswald (DE) avec Joscha Diehl, à Toulouse avec Guillaume Cébron et à la New-York University sur la campus d'Abu Dhabi avec M. Banna. 
 
 
-A cette adresse [wiki](https://nci-wiki.apps.math.cnrs.fr/), le wiki des indépendances non-commutatives en construction. 
-
-
 Nous organisons avec mon collègue Emre Anakok un stage d'observation au MAP5 à destination des collègiens et lycéens, pour candidater, c'est [ici](https://map5.mi.parisdescartes.fr/offres-demploi/offres-de-stages/) !
 
 Je suis membre de l'Association for Human Mathematics, [AHM](https://www.ahmath.org/). Je défends la pratique humaine des mathématiques contre leur instrumentalisation par le techno-fascisme.

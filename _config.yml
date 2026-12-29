@@ -1,2 +1,8 @@
-title: "Nicolas Gilliers"
+title: Nicolas Gilliers
+author: Nicolas Gilliers
+email: nicolas.gilliers@u-paris.fr
+description: >-
+  Maître de conférences au MAP5, Université Paris-Cité.
 theme: minima
+plugins:
+  - jekyll-feed
