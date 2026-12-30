@@ -18,12 +18,17 @@ J'ai travaillé dans plusieurs laboratoires pendant mes post-doctorats, à Trond
 Nous organisons avec mon collègue Emre Anakok un stage d'observation au MAP5 à destination des collègiens et lycéens, pour candidater, c'est [ici](https://map5.mi.parisdescartes.fr/offres-demploi/offres-de-stages/) !
 
 ## AHM
-Je suis membre de l'Association for Human Mathematics, [AHM](https://www.ahmath.org/). Je défends la pratique humaine des mathématiques contre leur instrumentalisation par le techno-fascisme.
 
-<a href="lien_sympa.html"> Inscription à la liste de diffusion de la section parisienne de l'AHM </a>
+Je suis membre de l'Association for Human Mathematics, [AHM](https://www.ahmath.org/).  
+Je défends la pratique humaine des mathématiques contre leur instrumentalisation par le techno-fascisme.  
 
 
+<a href="lien_sympa.html"> Inscription à la liste de diffusion de la section parisienne de l'AHM </a>\
 [Serveur discord de la communauté FR](https://discord.gg/AePNtw7nX)
+
+
+To journal's editor: my review are entirely human-generated and I will not accept to review an article containing a detectable amount of AI content.\
+
 
 <div style="text-align: center;">
   <img src="felix.svg" style="width:200px; height=200px;">
