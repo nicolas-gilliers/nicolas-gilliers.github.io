@@ -27,13 +27,13 @@ Je défends la pratique humaine des mathématiques contre leur instrumentalisati
 [Serveur discord de la communauté FR](https://discord.gg/AePNtw7nX)
 
 
-To journal's editor: my review are entirely human-generated and I will not accept to review an article containing a detectable amount of AI content.\
+To journal's editor: my review are entirely human-generated and I will not accept to review an article containing a detectable amount of AI content.
 
-
+<br><br>
 <div style="text-align: center;">
   <img src="felix.svg" style="width:200px; height=200px;">
 </div>
-
+<br><br><br>
 > « [...] decoupling the act of mechanical "solving" from the human social process of "understanding" produces a sterile repository of dead logical artifacts. »
 > 
 > — R. DeMillo et R. Lipton, *The Industrialization of Noise: Why automated proof solving is the Same Old Dead End*
