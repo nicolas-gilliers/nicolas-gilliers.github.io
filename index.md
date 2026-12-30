@@ -14,6 +14,12 @@ layout: default
 Je suis maître de conférence au [MAP5](https://map5.mi.parisdescartes.fr/) dans l'équipe de probabilité. Je m'intéresse aux matrices aléatoires, aux indépendances non-commutatives et à l'algèbre.
 J'ai travaillé dans plusieurs laboratoires pendant mes post-doctorats, à Trondheim (NO) avec Kurusch Ebrahimi-Fard, à Greifswald (DE) avec Joscha Diehl, à Toulouse avec Guillaume Cébron et à la New-York University sur la campus d'Abu Dhabi avec M. Banna. 
 
+<br><br>
+<div style="text-align: center;">
+  <img src="felix.svg" style="width:200px; height=200px;">
+</div>
+<br><br><br>
+
 ## News
 Nous organisons avec mon collègue Emre Anakok un stage d'observation au MAP5 à destination des collègiens et lycéens, pour candidater, c'est [ici](https://map5.mi.parisdescartes.fr/offres-demploi/offres-de-stages/) !
 
@@ -29,11 +35,6 @@ Je défends la pratique humaine des mathématiques contre leur instrumentalisati
 
 To journal's editor: my review are entirely human-generated and I will not accept to review an article containing a detectable amount of AI content.
 
-<br><br>
-<div style="text-align: center;">
-  <img src="felix.svg" style="width:200px; height=200px;">
-</div>
-<br><br><br>
 > « [...] decoupling the act of mechanical "solving" from the human social process of "understanding" produces a sterile repository of dead logical artifacts. »
 > 
 > — R. DeMillo et R. Lipton, *The Industrialization of Noise: Why automated proof solving is the Same Old Dead End*
